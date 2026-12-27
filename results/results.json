@@ -1,0 +1,2658 @@
+{
+ "dataset": {
+  "bus_load": 0.09857173230831512,
+  "dropped": {
+   "STEERING": 1183,
+   "ENGINE": 409,
+   "WHEELS": 588,
+   "ABS_SPEED": 587,
+   "BRAKE": 587,
+   "TRANSMISSION": 229,
+   "BODY": 110,
+   "BATTERY": 111,
+   "ENGINE_TEMPS": 111
+  },
+  "frames": 874520,
+  "duration": 1950.0
+ },
+ "blocks": [
+  {
+   "name": "train",
+   "start": 0.0,
+   "end": 480.0,
+   "attacks": []
+  },
+  {
+   "name": "val",
+   "start": 480.0,
+   "end": 780.0,
+   "attacks": [
+    {
+     "kind": "replay",
+     "start": 508.05,
+     "duration": 2.021,
+     "offset_s": 49.85347143760231,
+     "ids": [
+      192
+     ],
+     "end": 510.071
+    },
+    {
+     "kind": "flooding",
+     "start": 525.1,
+     "duration": 3.872,
+     "arb_id": 0,
+     "rate_hz": 1000.0,
+     "payload": "0000000000000000",
+     "end": 528.972
+    },
+    {
+     "kind": "spoofing",
+     "start": 557.338,
+     "duration": 3.019,
+     "target_id": 180,
+     "rate_hz": 100.0,
+     "set_values": {
+      "speed_kph": 280.0
+     },
+     "offsets": {},
+     "end": 560.357
+    },
+    {
+     "kind": "fuzzing",
+     "start": 596.697,
+     "duration": 4.214,
+     "rate_hz": 200.0,
+     "known_ids_only": false,
+     "random_dlc": true,
+     "end": 600.9110000000001
+    },
+    {
+     "kind": "replay",
+     "start": 625.296,
+     "duration": 4.489,
+     "offset_s": 18.010601692892227,
+     "ids": [
+      160,
+      180,
+      416
+     ],
+     "end": 629.7850000000001
+    },
+    {
+     "kind": "fuzzing",
+     "start": 635.859,
+     "duration": 4.45,
+     "rate_hz": 50.0,
+     "known_ids_only": true,
+     "random_dlc": true,
+     "end": 640.3090000000001
+    },
+    {
+     "kind": "spoofing",
+     "start": 673.296,
+     "duration": 4.06,
+     "target_id": 192,
+     "rate_hz": 100.0,
+     "set_values": {
+      "brake_bar": 150.0,
+      "brake_on": 1.0
+     },
+     "offsets": {},
+     "end": 677.356
+    },
+    {
+     "kind": "suppression",
+     "start": 703.017,
+     "duration": 4.517,
+     "target_id": 704,
+     "end": 707.5340000000001
+    },
+    {
+     "kind": "flooding",
+     "start": 726.953,
+     "duration": 3.987,
+     "arb_id": 80,
+     "rate_hz": 1000.0,
+     "payload": "0000000000000000",
+     "end": 730.9399999999999
+    },
+    {
+     "kind": "suppression",
+     "start": 765.692,
+     "duration": 2.77,
+     "target_id": 704,
+     "end": 768.462
+    }
+   ]
+  },
+  {
+   "name": "test_flooding",
+   "start": 780.0,
+   "end": 930.0,
+   "attacks": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "duration": 3.478,
+     "arb_id": 0,
+     "rate_hz": 2000.0,
+     "payload": "0000000000000000",
+     "end": 793.577
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "duration": 2.618,
+     "arb_id": 80,
+     "rate_hz": 4000.0,
+     "payload": "0000000000000000",
+     "end": 834.945
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "duration": 4.039,
+     "arb_id": 80,
+     "rate_hz": 4000.0,
+     "payload": "0000000000000000",
+     "end": 886.032
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "duration": 4.967,
+     "arb_id": 1,
+     "rate_hz": 1000.0,
+     "payload": "0000000000000000",
+     "end": 902.257
+    }
+   ]
+  },
+  {
+   "name": "test_fuzzing",
+   "start": 930.0,
+   "end": 1080.0,
+   "attacks": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "duration": 4.031,
+     "rate_hz": 200.0,
+     "known_ids_only": false,
+     "random_dlc": true,
+     "end": 966.659
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "duration": 4.393,
+     "rate_hz": 200.0,
+     "known_ids_only": false,
+     "random_dlc": true,
+     "end": 980.9100000000001
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "duration": 2.601,
+     "rate_hz": 200.0,
+     "known_ids_only": false,
+     "random_dlc": true,
+     "end": 1034.968
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "duration": 5.915,
+     "rate_hz": 200.0,
+     "known_ids_only": false,
+     "random_dlc": true,
+     "end": 1065.125
+    }
+   ]
+  },
+  {
+   "name": "test_spoofing",
+   "start": 1080.0,
+   "end": 1230.0,
+   "attacks": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "duration": 4.706,
+     "target_id": 160,
+     "rate_hz": 200.0,
+     "set_values": {
+      "rpm": 6500.0
+     },
+     "offsets": {},
+     "end": 1098.52
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "duration": 3.761,
+     "target_id": 180,
+     "rate_hz": 100.0,
+     "set_values": {
+      "speed_kph": 0.0
+     },
+     "offsets": {},
+     "end": 1135.047
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "duration": 2.387,
+     "target_id": 180,
+     "rate_hz": 100.0,
+     "set_values": {
+      "speed_kph": 280.0
+     },
+     "offsets": {},
+     "end": 1189.1119999999999
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "duration": 2.86,
+     "target_id": 180,
+     "rate_hz": 100.0,
+     "set_values": {
+      "speed_kph": 0.0
+     },
+     "offsets": {},
+     "end": 1216.0919999999999
+    }
+   ]
+  },
+  {
+   "name": "test_replay",
+   "start": 1230.0,
+   "end": 1380.0,
+   "attacks": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "duration": 5.496,
+     "offset_s": 16.580790790415286,
+     "ids": [
+      160,
+      180,
+      416
+     ],
+     "end": 1261.7230000000002
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "duration": 5.38,
+     "offset_s": 38.48595739296386,
+     "ids": null,
+     "end": 1303.644
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "duration": 2.582,
+     "offset_s": 56.39528423722622,
+     "ids": [
+      192
+     ],
+     "end": 1317.8590000000002
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "duration": 4.209,
+     "offset_s": 42.07858526112404,
+     "ids": [
+      160,
+      180,
+      416
+     ],
+     "end": 1353.866
+    }
+   ]
+  },
+  {
+   "name": "test_suppression",
+   "start": 1380.0,
+   "end": 1530.0,
+   "attacks": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "duration": 4.279,
+     "target_id": 704,
+     "end": 1403.958
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "duration": 3.644,
+     "target_id": 208,
+     "end": 1434.956
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "duration": 5.505,
+     "target_id": 192,
+     "end": 1476.9620000000002
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "duration": 4.191,
+     "target_id": 180,
+     "end": 1507.506
+    }
+   ]
+  },
+  {
+   "name": "test_mixed",
+   "start": 1530.0,
+   "end": 1770.0,
+   "attacks": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "duration": 5.869,
+     "offset_s": 31.411012319474064,
+     "ids": [
+      180
+     ],
+     "end": 1557.6309999999999
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "duration": 4.095,
+     "arb_id": 1,
+     "rate_hz": 2000.0,
+     "payload": "0000000000000000",
+     "end": 1590.0
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "duration": 4.361,
+     "arb_id": 80,
+     "rate_hz": 2000.0,
+     "payload": "0000000000000000",
+     "end": 1615.1170000000002
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "duration": 4.076,
+     "offset_s": 17.553113903840774,
+     "ids": [
+      192
+     ],
+     "end": 1645.381
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "duration": 5.734,
+     "rate_hz": 500.0,
+     "known_ids_only": false,
+     "random_dlc": true,
+     "end": 1660.827
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "duration": 5.242,
+     "target_id": 704,
+     "end": 1691.523
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "duration": 5.261,
+     "arb_id": 0,
+     "rate_hz": 4000.0,
+     "payload": "0000000000000000",
+     "end": 1718.0249999999999
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "duration": 5.172,
+     "target_id": 208,
+     "end": 1755.953
+    }
+   ]
+  },
+  {
+   "name": "test_clean",
+   "start": 1770.0,
+   "end": 1950.0,
+   "attacks": []
+  }
+ ],
+ "frame": {
+  "rules": {
+   "test_flooding": {
+    "tp": 38551,
+    "fp": 0,
+    "fn": 0,
+    "tn": 57824,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+   },
+   "test_fuzzing": {
+    "tp": 3390,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60002,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+   },
+   "test_spoofing": {
+    "tp": 902,
+    "fp": 0,
+    "fn": 942,
+    "tn": 60000,
+    "precision": 1.0,
+    "recall": 0.4891540130151844,
+    "f1": 0.6569555717407138,
+    "fpr": 0.0
+   },
+   "test_replay": {
+    "tp": 76,
+    "fp": 410,
+    "fn": 4147,
+    "tn": 59591,
+    "precision": 0.15637860082304528,
+    "recall": 0.017996684821217145,
+    "f1": 0.03227861541728605,
+    "fpr": 0.006833219446342561
+   },
+   "test_suppression": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 59108,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "test_mixed": {
+    "tp": 40823,
+    "fp": 0,
+    "fn": 497,
+    "tn": 93692,
+    "precision": 1.0,
+    "recall": 0.98797192642788,
+    "f1": 0.9939495757398682,
+    "fpr": 0.0
+   },
+   "test_clean": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72002,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "all_test": {
+    "tp": 83742,
+    "fp": 410,
+    "fn": 5586,
+    "tn": 462219,
+    "precision": 0.9951278638653864,
+    "recall": 0.9374664159054272,
+    "f1": 0.9654369379755593,
+    "fpr": 0.0008862392975797021
+   }
+  },
+  "timing": {
+   "test_flooding": {
+    "tp": 38547,
+    "fp": 48,
+    "fn": 4,
+    "tn": 57776,
+    "precision": 0.9987563155849203,
+    "recall": 0.999896241342637,
+    "f1": 0.9993259533870842,
+    "fpr": 0.0008301051466519093
+   },
+   "test_fuzzing": {
+    "tp": 15,
+    "fp": 4,
+    "fn": 3375,
+    "tn": 59998,
+    "precision": 0.7894736842105263,
+    "recall": 0.004424778761061947,
+    "f1": 0.00880023467292461,
+    "fpr": 6.666444451851606e-05
+   },
+   "test_spoofing": {
+    "tp": 1267,
+    "fp": 577,
+    "fn": 577,
+    "tn": 59423,
+    "precision": 0.6870932754880694,
+    "recall": 0.6870932754880694,
+    "f1": 0.6870932754880694,
+    "fpr": 0.009616666666666667
+   },
+   "test_replay": {
+    "tp": 3022,
+    "fp": 1201,
+    "fn": 1201,
+    "tn": 58800,
+    "precision": 0.7156050201278712,
+    "recall": 0.7156050201278712,
+    "f1": 0.7156050201278712,
+    "fpr": 0.020016333061115648
+   },
+   "test_suppression": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 59108,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "test_mixed": {
+    "tp": 38460,
+    "fp": 26,
+    "fn": 2860,
+    "tn": 93666,
+    "precision": 0.9993244296627345,
+    "recall": 0.930784123910939,
+    "f1": 0.9638373054657544,
+    "fpr": 0.0002775050164368356
+   },
+   "test_clean": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72002,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "all_test": {
+    "tp": 81311,
+    "fp": 1856,
+    "fn": 8017,
+    "tn": 460773,
+    "precision": 0.9776834561785324,
+    "recall": 0.9102521046032599,
+    "f1": 0.9427635583640106,
+    "fpr": 0.004011853990994944
+   }
+  },
+  "iforest": {
+   "test_flooding": {
+    "tp": 38548,
+    "fp": 14,
+    "fn": 3,
+    "tn": 57810,
+    "precision": 0.9996369482910638,
+    "recall": 0.9999221810069777,
+    "f1": 0.9997795443051106,
+    "fpr": 0.00024211400110680687
+   },
+   "test_fuzzing": {
+    "tp": 1724,
+    "fp": 11,
+    "fn": 1666,
+    "tn": 59991,
+    "precision": 0.9936599423631124,
+    "recall": 0.5085545722713865,
+    "f1": 0.672780487804878,
+    "fpr": 0.00018332722242591913
+   },
+   "test_spoofing": {
+    "tp": 1801,
+    "fp": 6,
+    "fn": 43,
+    "tn": 59994,
+    "precision": 0.9966795794133924,
+    "recall": 0.9766811279826464,
+    "f1": 0.986579019446727,
+    "fpr": 0.0001
+   },
+   "test_replay": {
+    "tp": 1220,
+    "fp": 410,
+    "fn": 3003,
+    "tn": 59591,
+    "precision": 0.7484662576687117,
+    "recall": 0.2888941510774331,
+    "f1": 0.4168802323594738,
+    "fpr": 0.006833219446342561
+   },
+   "test_suppression": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 0,
+    "tn": 59105,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "fpr": 5.075455099140556e-05
+   },
+   "test_mixed": {
+    "tp": 39937,
+    "fp": 6,
+    "fn": 1383,
+    "tn": 93686,
+    "precision": 0.9998497859449715,
+    "recall": 0.9665295256534366,
+    "f1": 0.982907350208582,
+    "fpr": 6.403961917773129e-05
+   },
+   "test_clean": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72002,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "all_test": {
+    "tp": 83230,
+    "fp": 450,
+    "fn": 6098,
+    "tn": 462179,
+    "precision": 0.9946223709369025,
+    "recall": 0.9317347304316675,
+    "f1": 0.9621520392120596,
+    "fpr": 0.0009727016680752828
+   }
+  },
+  "ocsvm": {
+   "test_flooding": {
+    "tp": 38241,
+    "fp": 1932,
+    "fn": 310,
+    "tn": 55892,
+    "precision": 0.9519079979090433,
+    "recall": 0.9919587040543696,
+    "f1": 0.9715207560591433,
+    "fpr": 0.03341173215273935
+   },
+   "test_fuzzing": {
+    "tp": 789,
+    "fp": 0,
+    "fn": 2601,
+    "tn": 60002,
+    "precision": 1.0,
+    "recall": 0.2327433628318584,
+    "f1": 0.3776022972002871,
+    "fpr": 0.0
+   },
+   "test_spoofing": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1844,
+    "tn": 60000,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.0
+   },
+   "test_replay": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4223,
+    "tn": 60001,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.0
+   },
+   "test_suppression": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 59108,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "test_mixed": {
+    "tp": 40262,
+    "fp": 3776,
+    "fn": 1058,
+    "tn": 89916,
+    "precision": 0.9142558699305146,
+    "recall": 0.9743949661181026,
+    "f1": 0.9433679327069519,
+    "fpr": 0.04030226700251889
+   },
+   "test_clean": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72002,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "all_test": {
+    "tp": 79292,
+    "fp": 5708,
+    "fn": 10036,
+    "tn": 456921,
+    "precision": 0.9328470588235294,
+    "recall": 0.8876500089557585,
+    "f1": 0.9096874856592171,
+    "fpr": 0.012338180269719366
+   }
+  },
+  "rf": {
+   "test_flooding": {
+    "tp": 38551,
+    "fp": 3,
+    "fn": 0,
+    "tn": 57821,
+    "precision": 0.9999221870623022,
+    "recall": 1.0,
+    "f1": 0.9999610920173788,
+    "fpr": 5.188157166574433e-05
+   },
+   "test_fuzzing": {
+    "tp": 3390,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60002,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+   },
+   "test_spoofing": {
+    "tp": 1444,
+    "fp": 421,
+    "fn": 400,
+    "tn": 59579,
+    "precision": 0.7742627345844504,
+    "recall": 0.7830802603036876,
+    "f1": 0.7786465354543004,
+    "fpr": 0.007016666666666667
+   },
+   "test_replay": {
+    "tp": 1542,
+    "fp": 1500,
+    "fn": 2681,
+    "tn": 58501,
+    "precision": 0.5069033530571992,
+    "recall": 0.3651432630831163,
+    "f1": 0.42450103234686853,
+    "fpr": 0.024999583340277663
+   },
+   "test_suppression": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 59108,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "test_mixed": {
+    "tp": 41287,
+    "fp": 1,
+    "fn": 33,
+    "tn": 93691,
+    "precision": 0.9999757798876187,
+    "recall": 0.9992013552758955,
+    "f1": 0.9995884175866745,
+    "fpr": 1.0673269862955215e-05
+   },
+   "test_clean": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72002,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "all_test": {
+    "tp": 86214,
+    "fp": 1925,
+    "fn": 3114,
+    "tn": 460704,
+    "precision": 0.9781594980655556,
+    "recall": 0.9651397098334229,
+    "f1": 0.9716059887190294,
+    "fpr": 0.004161001580099821
+   }
+  },
+  "ensemble": {
+   "test_flooding": {
+    "tp": 38551,
+    "fp": 53,
+    "fn": 0,
+    "tn": 57771,
+    "precision": 0.9986270852761372,
+    "recall": 1.0,
+    "f1": 0.9993130710906617,
+    "fpr": 0.0009165744327614831
+   },
+   "test_fuzzing": {
+    "tp": 3390,
+    "fp": 13,
+    "fn": 0,
+    "tn": 59989,
+    "precision": 0.9961798413164854,
+    "recall": 1.0,
+    "f1": 0.9980862652730751,
+    "fpr": 0.00021665944468517715
+   },
+   "test_spoofing": {
+    "tp": 1843,
+    "fp": 582,
+    "fn": 1,
+    "tn": 59418,
+    "precision": 0.76,
+    "recall": 0.9994577006507592,
+    "f1": 0.8634340594987117,
+    "fpr": 0.0097
+   },
+   "test_replay": {
+    "tp": 3076,
+    "fp": 1836,
+    "fn": 1147,
+    "tn": 58165,
+    "precision": 0.6262214983713354,
+    "recall": 0.7283921382903149,
+    "f1": 0.6734537493158183,
+    "fpr": 0.030599490008499857
+   },
+   "test_suppression": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 0,
+    "tn": 59105,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "fpr": 5.075455099140556e-05
+   },
+   "test_mixed": {
+    "tp": 41320,
+    "fp": 28,
+    "fn": 0,
+    "tn": 93664,
+    "precision": 0.9993228209345071,
+    "recall": 1.0,
+    "f1": 0.9996612957855519,
+    "fpr": 0.000298851556162746
+   },
+   "test_clean": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72002,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": 0.0
+   },
+   "all_test": {
+    "tp": 88180,
+    "fp": 2515,
+    "fn": 1148,
+    "tn": 460114,
+    "precision": 0.972269695132036,
+    "recall": 0.9871484864768045,
+    "f1": 0.9796525999455625,
+    "fpr": 0.005436321544909636
+   }
+  }
+ },
+ "events": {
+  "rules": {
+   "test_flooding": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "end": 793.577,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "end": 834.945,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "end": 886.032,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "end": 902.257,
+     "detected": true,
+     "latency_ms": 0.27000000000043656,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_fuzzing": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "end": 966.659,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "end": 980.9100000000001,
+     "detected": true,
+     "latency_ms": 0.3789999999526117,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "end": 1034.968,
+     "detected": true,
+     "latency_ms": 0.22800000010647636,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "end": 1065.125,
+     "detected": true,
+     "latency_ms": 0.3289999999651627,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_spoofing": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "end": 1098.52,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "end": 1135.047,
+     "detected": true,
+     "latency_ms": 0.24599999983365706,
+     "first_type": "replay",
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "end": 1189.1119999999999,
+     "detected": true,
+     "latency_ms": 0.24600000006103073,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "end": 1216.0919999999999,
+     "detected": true,
+     "latency_ms": 0.45700000009674113,
+     "first_type": "replay",
+     "type_match": false
+    }
+   ],
+   "test_replay": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "end": 1261.7230000000002,
+     "detected": true,
+     "latency_ms": 5.183999999871958,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "end": 1303.644,
+     "detected": true,
+     "latency_ms": 4207.8070000000025,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "end": 1317.8590000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "end": 1353.866,
+     "detected": true,
+     "latency_ms": 12.032000000090193,
+     "first_type": "spoofing",
+     "type_match": true
+    }
+   ],
+   "test_suppression": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "end": 1403.958,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "end": 1434.956,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "end": 1476.9620000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "end": 1507.506,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_mixed": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "end": 1557.6309999999999,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "end": 1590.0,
+     "detected": true,
+     "latency_ms": 0.2540000000408327,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "end": 1615.1170000000002,
+     "detected": true,
+     "latency_ms": 0.25899999991452205,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "end": 1645.381,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "end": 1660.827,
+     "detected": true,
+     "latency_ms": 0.354999999899519,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "end": 1691.523,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "end": 1718.0249999999999,
+     "detected": true,
+     "latency_ms": 0.2470000001721928,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "end": 1755.953,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_clean": []
+  },
+  "timing": {
+   "test_flooding": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "end": 793.577,
+     "detected": true,
+     "latency_ms": 0.7299999999759166,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "end": 834.945,
+     "detected": true,
+     "latency_ms": 0.5029999999806023,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "end": 886.032,
+     "detected": true,
+     "latency_ms": 0.647999999955573,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "end": 902.257,
+     "detected": true,
+     "latency_ms": 1.2410000000500077,
+     "first_type": "flooding",
+     "type_match": true
+    }
+   ],
+   "test_fuzzing": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "end": 966.659,
+     "detected": true,
+     "latency_ms": 920.3659999999445,
+     "first_type": "spoofing",
+     "type_match": false
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "end": 980.9100000000001,
+     "detected": true,
+     "latency_ms": 1081.733999999983,
+     "first_type": "replay",
+     "type_match": false
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "end": 1034.968,
+     "detected": true,
+     "latency_ms": 1205.654000000095,
+     "first_type": "spoofing",
+     "type_match": false
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "end": 1065.125,
+     "detected": true,
+     "latency_ms": 400.1779999998689,
+     "first_type": "spoofing",
+     "type_match": false
+    }
+   ],
+   "test_spoofing": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "end": 1098.52,
+     "detected": true,
+     "latency_ms": 0.6499999999505235,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "end": 1135.047,
+     "detected": true,
+     "latency_ms": 0.24599999983365706,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "end": 1189.1119999999999,
+     "detected": true,
+     "latency_ms": 0.24600000006103073,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "end": 1216.0919999999999,
+     "detected": true,
+     "latency_ms": 1.7270000000735308,
+     "first_type": "replay",
+     "type_match": false
+    }
+   ],
+   "test_replay": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "end": 1261.7230000000002,
+     "detected": true,
+     "latency_ms": 1.768999999967491,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "end": 1303.644,
+     "detected": true,
+     "latency_ms": 4.257000000052358,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "end": 1317.8590000000002,
+     "detected": true,
+     "latency_ms": 5.36299999998846,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "end": 1353.866,
+     "detected": true,
+     "latency_ms": 2.842999999984386,
+     "first_type": "spoofing",
+     "type_match": true
+    }
+   ],
+   "test_suppression": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "end": 1403.958,
+     "detected": true,
+     "latency_ms": 188.58799999998155,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "end": 1434.956,
+     "detected": true,
+     "latency_ms": 23.615000000063446,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "end": 1476.9620000000002,
+     "detected": true,
+     "latency_ms": 47.83099999986007,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "end": 1507.506,
+     "detected": true,
+     "latency_ms": 48.230999999987034,
+     "first_type": "suppression",
+     "type_match": true
+    }
+   ],
+   "test_mixed": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "end": 1557.6309999999999,
+     "detected": true,
+     "latency_ms": 13.384999999971114,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "end": 1590.0,
+     "detected": true,
+     "latency_ms": 0.7600000001275475,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "end": 1615.1170000000002,
+     "detected": true,
+     "latency_ms": 0.7809999999608408,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "end": 1645.381,
+     "detected": true,
+     "latency_ms": 13.480999999956111,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "end": 1660.827,
+     "detected": true,
+     "latency_ms": 173.91399999996793,
+     "first_type": "spoofing",
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "end": 1691.523,
+     "detected": true,
+     "latency_ms": 184.70700000011675,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "end": 1718.0249999999999,
+     "detected": true,
+     "latency_ms": 0.49300000000584987,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "end": 1755.953,
+     "detected": true,
+     "latency_ms": 22.265000000061264,
+     "first_type": "suppression",
+     "type_match": true
+    }
+   ],
+   "test_clean": []
+  },
+  "iforest": {
+   "test_flooding": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "end": 793.577,
+     "detected": true,
+     "latency_ms": 3.9449999999305874,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "end": 834.945,
+     "detected": true,
+     "latency_ms": 8.570999999960804,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "end": 886.032,
+     "detected": true,
+     "latency_ms": 5.813999999986663,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "end": 902.257,
+     "detected": true,
+     "latency_ms": 23.199000000090564,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_fuzzing": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "end": 966.659,
+     "detected": true,
+     "latency_ms": 30.164000000013402,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "end": 980.9100000000001,
+     "detected": true,
+     "latency_ms": 49.63499999996657,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "end": 1034.968,
+     "detected": true,
+     "latency_ms": 11.983000000100219,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "end": 1065.125,
+     "detected": true,
+     "latency_ms": 1.6590000000178406,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_spoofing": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "end": 1098.52,
+     "detected": true,
+     "latency_ms": 55.576999999857435,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "end": 1135.047,
+     "detected": true,
+     "latency_ms": 45.68300000005365,
+     "first_type": "replay",
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "end": 1189.1119999999999,
+     "detected": true,
+     "latency_ms": 61.05700000011893,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "end": 1216.0919999999999,
+     "detected": true,
+     "latency_ms": 112.95900000004622,
+     "first_type": "replay",
+     "type_match": false
+    }
+   ],
+   "test_replay": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "end": 1261.7230000000002,
+     "detected": true,
+     "latency_ms": 46.3720000000194,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "end": 1303.644,
+     "detected": true,
+     "latency_ms": 99.42800000021634,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "end": 1317.8590000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "end": 1353.866,
+     "detected": true,
+     "latency_ms": 102.27900000018053,
+     "first_type": "replay",
+     "type_match": true
+    }
+   ],
+   "test_suppression": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "end": 1403.958,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "end": 1434.956,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "end": 1476.9620000000002,
+     "detected": true,
+     "latency_ms": 2869.9009999997998,
+     "first_type": "replay",
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "end": 1507.506,
+     "detected": true,
+     "latency_ms": 882.7139999998508,
+     "first_type": "replay",
+     "type_match": false
+    }
+   ],
+   "test_mixed": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "end": 1557.6309999999999,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "end": 1590.0,
+     "detected": true,
+     "latency_ms": 38.743999999951484,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "end": 1615.1170000000002,
+     "detected": true,
+     "latency_ms": 43.44999999989341,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "end": 1645.381,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "end": 1660.827,
+     "detected": true,
+     "latency_ms": 57.49500000001717,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "end": 1691.523,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "end": 1718.0249999999999,
+     "detected": true,
+     "latency_ms": 24.355000000014115,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "end": 1755.953,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_clean": []
+  },
+  "ocsvm": {
+   "test_flooding": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "end": 793.577,
+     "detected": true,
+     "latency_ms": 54.24499999992349,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "end": 834.945,
+     "detected": true,
+     "latency_ms": 59.00099999996655,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "end": 886.032,
+     "detected": true,
+     "latency_ms": 56.24399999999241,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "end": 902.257,
+     "detected": true,
+     "latency_ms": 125.32900000007885,
+     "first_type": "flooding",
+     "type_match": true
+    }
+   ],
+   "test_fuzzing": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "end": 966.659,
+     "detected": true,
+     "latency_ms": 2140.1069999999436,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "end": 980.9100000000001,
+     "detected": true,
+     "latency_ms": 1831.805999999915,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "end": 1034.968,
+     "detected": true,
+     "latency_ms": 120.56299999994735,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "end": 1065.125,
+     "detected": true,
+     "latency_ms": 107.69600000003265,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_spoofing": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "end": 1098.52,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "end": 1135.047,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "end": 1189.1119999999999,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "end": 1216.0919999999999,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_replay": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "end": 1261.7230000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "end": 1303.644,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "end": 1317.8590000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "end": 1353.866,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_suppression": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "end": 1403.958,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "end": 1434.956,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "end": 1476.9620000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "end": 1507.506,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_mixed": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "end": 1557.6309999999999,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "end": 1590.0,
+     "detected": true,
+     "latency_ms": 89.76200000006429,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "end": 1615.1170000000002,
+     "detected": true,
+     "latency_ms": 43.44999999989341,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "end": 1645.381,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "end": 1660.827,
+     "detected": true,
+     "latency_ms": 57.49500000001717,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "end": 1691.523,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "end": 1718.0249999999999,
+     "detected": true,
+     "latency_ms": 24.355000000014115,
+     "first_type": "flooding",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "end": 1755.953,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_clean": []
+  },
+  "rf": {
+   "test_flooding": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "end": 793.577,
+     "detected": true,
+     "latency_ms": 3.9449999999305874,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "end": 834.945,
+     "detected": true,
+     "latency_ms": 8.570999999960804,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "end": 886.032,
+     "detected": true,
+     "latency_ms": 5.813999999986663,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "end": 902.257,
+     "detected": true,
+     "latency_ms": 23.199000000090564,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_fuzzing": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "end": 966.659,
+     "detected": true,
+     "latency_ms": 30.164000000013402,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "end": 980.9100000000001,
+     "detected": true,
+     "latency_ms": 49.63499999996657,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "end": 1034.968,
+     "detected": true,
+     "latency_ms": 11.983000000100219,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "end": 1065.125,
+     "detected": true,
+     "latency_ms": 1.6590000000178406,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_spoofing": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "end": 1098.52,
+     "detected": true,
+     "latency_ms": 5.231999999978143,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "end": 1135.047,
+     "detected": true,
+     "latency_ms": 45.68300000005365,
+     "first_type": "replay",
+     "type_match": false
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "end": 1189.1119999999999,
+     "detected": true,
+     "latency_ms": 5.988999999999578,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "end": 1216.0919999999999,
+     "detected": true,
+     "latency_ms": 60.60200000001714,
+     "first_type": "replay",
+     "type_match": false
+    }
+   ],
+   "test_replay": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "end": 1261.7230000000002,
+     "detected": true,
+     "latency_ms": 46.3720000000194,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "end": 1303.644,
+     "detected": true,
+     "latency_ms": 47.67300000003161,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "end": 1317.8590000000002,
+     "detected": true,
+     "latency_ms": 43.84000000004562,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "end": 1353.866,
+     "detected": true,
+     "latency_ms": 47.23500000000058,
+     "first_type": "spoofing",
+     "type_match": true
+    }
+   ],
+   "test_suppression": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "end": 1403.958,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "end": 1434.956,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "end": 1476.9620000000002,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "end": 1507.506,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_mixed": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "end": 1557.6309999999999,
+     "detected": true,
+     "latency_ms": 63.99499999997715,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "end": 1590.0,
+     "detected": true,
+     "latency_ms": 38.743999999951484,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "end": 1615.1170000000002,
+     "detected": true,
+     "latency_ms": 43.44999999989341,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "end": 1645.381,
+     "detected": true,
+     "latency_ms": 26.768999999831067,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "end": 1660.827,
+     "detected": true,
+     "latency_ms": 4.3969999999262654,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "end": 1691.523,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "end": 1718.0249999999999,
+     "detected": true,
+     "latency_ms": 24.355000000014115,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "end": 1755.953,
+     "detected": false,
+     "latency_ms": null,
+     "first_type": null,
+     "type_match": false
+    }
+   ],
+   "test_clean": []
+  },
+  "ensemble": {
+   "test_flooding": [
+    {
+     "kind": "flooding",
+     "start": 790.099,
+     "end": 793.577,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 832.327,
+     "end": 834.945,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 881.993,
+     "end": 886.032,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 897.29,
+     "end": 902.257,
+     "detected": true,
+     "latency_ms": 0.27000000000043656,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_fuzzing": [
+    {
+     "kind": "fuzzing",
+     "start": 962.628,
+     "end": 966.659,
+     "detected": true,
+     "latency_ms": 0.2459999999473439,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 976.517,
+     "end": 980.9100000000001,
+     "detected": true,
+     "latency_ms": 0.3789999999526117,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1032.367,
+     "end": 1034.968,
+     "detected": true,
+     "latency_ms": 0.22800000010647636,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1059.21,
+     "end": 1065.125,
+     "detected": true,
+     "latency_ms": 0.3289999999651627,
+     "first_type": "fuzzing",
+     "type_match": true
+    }
+   ],
+   "test_spoofing": [
+    {
+     "kind": "spoofing",
+     "start": 1093.814,
+     "end": 1098.52,
+     "detected": true,
+     "latency_ms": 0.6499999999505235,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1131.286,
+     "end": 1135.047,
+     "detected": true,
+     "latency_ms": 0.24599999983365706,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1186.725,
+     "end": 1189.1119999999999,
+     "detected": true,
+     "latency_ms": 0.24600000006103073,
+     "first_type": "spoofing",
+     "type_match": true
+    },
+    {
+     "kind": "spoofing",
+     "start": 1213.232,
+     "end": 1216.0919999999999,
+     "detected": true,
+     "latency_ms": 0.45700000009674113,
+     "first_type": "replay",
+     "type_match": false
+    }
+   ],
+   "test_replay": [
+    {
+     "kind": "replay",
+     "start": 1256.227,
+     "end": 1261.7230000000002,
+     "detected": true,
+     "latency_ms": 1.768999999967491,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1298.264,
+     "end": 1303.644,
+     "detected": true,
+     "latency_ms": 4.257000000052358,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1315.277,
+     "end": 1317.8590000000002,
+     "detected": true,
+     "latency_ms": 5.36299999998846,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1349.657,
+     "end": 1353.866,
+     "detected": true,
+     "latency_ms": 2.842999999984386,
+     "first_type": "spoofing",
+     "type_match": true
+    }
+   ],
+   "test_suppression": [
+    {
+     "kind": "suppression",
+     "start": 1399.679,
+     "end": 1403.958,
+     "detected": true,
+     "latency_ms": 188.58799999998155,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1431.312,
+     "end": 1434.956,
+     "detected": true,
+     "latency_ms": 23.615000000063446,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1471.457,
+     "end": 1476.9620000000002,
+     "detected": true,
+     "latency_ms": 47.83099999986007,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1503.315,
+     "end": 1507.506,
+     "detected": true,
+     "latency_ms": 48.230999999987034,
+     "first_type": "suppression",
+     "type_match": true
+    }
+   ],
+   "test_mixed": [
+    {
+     "kind": "replay",
+     "start": 1551.762,
+     "end": 1557.6309999999999,
+     "detected": true,
+     "latency_ms": 13.384999999971114,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1585.905,
+     "end": 1590.0,
+     "detected": true,
+     "latency_ms": 0.2540000000408327,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1610.756,
+     "end": 1615.1170000000002,
+     "detected": true,
+     "latency_ms": 0.25899999991452205,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "replay",
+     "start": 1641.305,
+     "end": 1645.381,
+     "detected": true,
+     "latency_ms": 13.480999999956111,
+     "first_type": "replay",
+     "type_match": true
+    },
+    {
+     "kind": "fuzzing",
+     "start": 1655.093,
+     "end": 1660.827,
+     "detected": true,
+     "latency_ms": 0.354999999899519,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1686.281,
+     "end": 1691.523,
+     "detected": true,
+     "latency_ms": 184.70700000011675,
+     "first_type": "suppression",
+     "type_match": true
+    },
+    {
+     "kind": "flooding",
+     "start": 1712.764,
+     "end": 1718.0249999999999,
+     "detected": true,
+     "latency_ms": 0.2470000001721928,
+     "first_type": "fuzzing",
+     "type_match": true
+    },
+    {
+     "kind": "suppression",
+     "start": 1750.781,
+     "end": 1755.953,
+     "detected": true,
+     "latency_ms": 22.265000000061264,
+     "first_type": "suppression",
+     "type_match": true
+    }
+   ],
+   "test_clean": []
+  }
+ },
+ "false_alarms": {
+  "rules": {
+   "all_test": {
+    "count": 0,
+    "per_hour": 0.0
+   },
+   "test_clean": {
+    "count": 0,
+    "per_hour": 0.0
+   }
+  },
+  "timing": {
+   "all_test": {
+    "count": 0,
+    "per_hour": 0.0
+   },
+   "test_clean": {
+    "count": 0,
+    "per_hour": 0.0
+   }
+  },
+  "iforest": {
+   "all_test": {
+    "count": 0,
+    "per_hour": 0.0
+   },
+   "test_clean": {
+    "count": 0,
+    "per_hour": 0.0
+   }
+  },
+  "ocsvm": {
+   "all_test": {
+    "count": 0,
+    "per_hour": 0.0
+   },
+   "test_clean": {
+    "count": 0,
+    "per_hour": 0.0
+   }
+  },
+  "rf": {
+   "all_test": {
+    "count": 0,
+    "per_hour": 0.0
+   },
+   "test_clean": {
+    "count": 0,
+    "per_hour": 0.0
+   }
+  },
+  "ensemble": {
+   "all_test": {
+    "count": 0,
+    "per_hour": 0.0
+   },
+   "test_clean": {
+    "count": 0,
+    "per_hour": 0.0
+   }
+  }
+ },
+ "thresholds": {
+  "iforest": 0.6999522973176456,
+  "ocsvm": -0.007610048460904295,
+  "rf": 0.5
+ },
+ "performance": {
+  "rules": {
+   "frames": 100000,
+   "seconds": 0.22614334599984431,
+   "fps": 442197.401643066,
+   "cpu_seconds": 0.21999999999999886,
+   "cpu_util_pct": 97.28342836147402,
+   "us_per_frame": 2.261433459998443
+  },
+  "timing": {
+   "frames": 100000,
+   "seconds": 0.053481086999909166,
+   "fps": 1869819.8860499945,
+   "cpu_seconds": 0.060000000000002274,
+   "cpu_util_pct": 112.18919316300392,
+   "us_per_frame": 0.5348108699990917
+  },
+  "features": {
+   "frames": 100000,
+   "seconds": 0.8249043840000923,
+   "fps": 121226.1711049275,
+   "cpu_seconds": 0.8199999999999932,
+   "cpu_util_pct": 99.40546030603971,
+   "us_per_frame": 8.249043840000923
+  },
+  "iforest_windowed": {
+   "frames": 100000,
+   "seconds": 8.564873462000378,
+   "fps": 11675.59572755724,
+   "cpu_seconds": 8.489999999999995,
+   "cpu_util_pct": 99.12580772696091,
+   "us_per_frame": 85.64873462000378
+  },
+  "pipeline_rules+timing+iforest": {
+   "frames": 100000,
+   "seconds": 10.140649020999717,
+   "fps": 9861.30175622048,
+   "cpu_seconds": 10.049999999999997,
+   "cpu_util_pct": 99.1060826500158,
+   "us_per_frame": 101.40649020999716
+  },
+  "pipeline_rules+timing": {
+   "frames": 100000,
+   "seconds": 1.6421841860001223,
+   "fps": 60894.50918631155,
+   "cpu_seconds": 1.6299999999999955,
+   "cpu_util_pct": 99.25804997368755,
+   "us_per_frame": 16.421841860001223
+  }
+ },
+ "platform": {
+  "python": "3.11.15",
+  "machine": "x86_64",
+  "processor": "x86_64"
+ }
+}
